@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulario de Inscripción</title>
+  </head>
+  <body>
+    <h1>Formulario de Inscripción</h1>
+    
+    <form action="https://httpbin.org/post" method="post">
+      
+      <label>Nombre:</label><br />
+      <input type="text" name="nombre" /><br /><br />
+
+      <label>Contraseña:</label><br />
+      <input type="password" name="password" /><br /><br />
+
+      <label>Género:</label><br />
+      <input type="radio" name="genero" value="hombre" /> Hombre
+      <input type="radio" name="genero" value="mujer" /> Mujer<br /><br />
+
+      <label>Intereses:</label><br />
+      <input type="checkbox" name="interes" value="ver pelicula" /> Leer
+      <input type="checkbox" name="interes" value="escuchar musica en ingles" />escuchar musica en ingles<br /><br />
+
+      <label>Hobbies:</label><br />
+      <select name="hobbies">
+        <option value="hacer dinero">hacer dinero</option>
+        <option value="cocinar cosas buenas">cocinar cosas buenas</option>
+      </select><br /><br />
+
+      <label>Comentario:</label><br />
+      <textarea name="comentario"></textarea><br /><br />
+
+      <button type="submit">Enviar</button>
+      <button type="reset">Limpiar</button>
+    </form>
+  </body>
+</html>
